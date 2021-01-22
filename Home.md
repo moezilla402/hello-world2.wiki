@@ -4,4 +4,4 @@ This Wiki contains some helpful hints from the [GitHub Mastering Markdown](https
 
 Also, markdown language is better than markup language!
 
-** *End if* **
+__*End if*__
